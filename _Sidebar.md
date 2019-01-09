@@ -6,7 +6,7 @@
 
 #### Audio
 - [[Audio Engine]]
-- [[Features Features]]
+- [[Audio Features]]
   - [[Timbre]]
   - [[Dynamics]]
   - [[Rhythm]]
